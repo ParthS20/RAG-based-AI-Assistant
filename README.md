@@ -1,7 +1,8 @@
 Hello everyone...
 
 This is an AI assistant project which combines the RAG functionality into it.
-In this you'll find code to:
+
+Structure of the application:
 1) backend -> FastAPI
 2) frontend -> Streamlit
 3) LLM -> gemma4:12b (using Ollama)
